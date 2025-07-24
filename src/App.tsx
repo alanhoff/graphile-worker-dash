@@ -1,5 +1,13 @@
+import { Dashboard } from "./components/Dashboard";
+import { Toaster } from "@/components/ui/sonner";
+
 function App() {
-    return <div></div>
+  return (
+    <>
+      <Dashboard />
+      <Toaster />
+    </>
+  );
 }
 
 export default App
